@@ -57,6 +57,8 @@ window.I18N = {
     fileError: 'Dosya okunamadı.',
     shortcutHint: 'Ctrl+Enter ile karşılaştır',
     footer: 'Metinler saklanmaz · Çerez yok · Analitik yok',
+    privacyLink: 'Gizlilik politikası',
+    sourceLink: 'Kaynak kodu',
   },
   en: {
     title: 'Diff',
@@ -114,6 +116,8 @@ window.I18N = {
     fileError: 'Could not read the file.',
     shortcutHint: 'Ctrl+Enter to compare',
     footer: 'Text is never stored · No cookies · No analytics',
+    privacyLink: 'Privacy policy',
+    sourceLink: 'Source code',
   },
 };
 

@@ -109,7 +109,16 @@
     </section>
   </main>
 
-  <footer class="footer" data-i18n="footer"></footer>
+  <footer class="footer">
+    <span data-i18n="footer"></span>
+    <!-- Links open in a new tab so the texts being compared are not lost. -->
+    <nav class="footer-links">
+      <a href="https://duka.tr/" target="_blank" rel="noopener">duka.tr</a>
+      <a href="privacy/" target="_blank" rel="noopener" data-i18n="privacyLink">Privacy policy</a>
+      <a href="https://github.com/duka-tr/diff" target="_blank" rel="noopener" data-i18n="sourceLink">Source code</a>
+      <a href="mailto:support@duka.tr">support@duka.tr</a>
+    </nav>
+  </footer>
 
   <script src="format.js?v=__V__"></script>
   <script src="app.js?v=__V__"></script>

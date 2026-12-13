@@ -1,17 +1,19 @@
+**English** · [Türkçe](README.tr.md)
+
 <p align="center">
   <img src="public/favicon.svg" alt="Diff logo" width="96" height="96">
 </p>
 
 <h1 align="center">Diff</h1>
 
-**Private text, JSON and XML diff that runs entirely in your browser.**
+**Private text, JSON and XML diff that runs entirely in your browser. Nothing is uploaded, no cookies, no analytics.**
 
 Paste two texts or drop two files and see what changed — side by side or unified, with word- or character-level
 highlights. The comparison runs in a Web Worker on your device; your text is never uploaded, stored or logged.
 
 No accounts, no cookies, no analytics, no build step and no dependencies: just a handful of static files.
 
-**Live:** [duka.tr/diff](https://duka.tr/diff/)
+**Open:** [duka.tr/diff](https://duka.tr/diff/) · **Privacy:** [policy](https://duka.tr/diff/privacy/)
 
 ---
 
@@ -41,7 +43,7 @@ Privacy is enforced by the browser, not just promised:
 - No cookies, no analytics, no third-party scripts, fonts or CDNs.
 
 The site is hosted on GitHub Pages, which, like any web server, keeps its own access logs (IP address, etc.).
-Your text never appears in them because it is never sent.
+Your text never appears in them because it is never sent. See the [privacy policy](https://duka.tr/diff/privacy/).
 
 ## How it works
 
@@ -138,6 +140,7 @@ public/              Static site (no build step, no dependencies)
   format.js          JSON/XML normalization
   style.css          Styles (light/dark themes)
   favicon.svg        Icon
+  privacy/           Privacy policy (styled by the duka.tr site, served at duka.tr/diff/privacy/)
 tests/               Diff engine and JSON normalization tests
 .github/workflows/   Tests and GitHub Pages deployment
 ```
@@ -153,14 +156,14 @@ Translations are welcome as pull requests.
 ## Support and contact
 
 - Report problems and ideas in [Issues](https://github.com/duka-tr/diff/issues).
-- Contact: [support@duka.tr](mailto:support@duka.tr)
+- Contact: [support@duka.tr](mailto:support@duka.tr) · Website: [duka.tr](https://duka.tr)
 - Starring the repository helps others find the project.
 
 ## Contributing
 
 Pull requests are welcome, including translations. Please read the duka.tr
-[contributing guidelines](https://github.com/duka-tr/.github/blob/main/CONTRIBUTING.md) first, and report security
-issues privately as described in the [security policy](https://github.com/duka-tr/.github/blob/main/SECURITY.md).
+[contributing guide](https://github.com/duka-tr/.github/blob/main/CONTRIBUTING.md) first, and report security
+problems privately as described in the [security policy](https://github.com/duka-tr/.github/blob/main/SECURITY.md).
 
 Specific to this project:
 
@@ -172,7 +175,8 @@ Specific to this project:
 
 ## License
 
-Diff is licensed under the [Apache License 2.0](LICENSE). Copyright 2026 duka.tr.
+Copyright 2026 duka.tr. Diff is licensed under the [Apache License 2.0](LICENSE).
+The Diff name and logo are not covered by the license; see [NOTICE](NOTICE).
 
 The diff engine implements Eugene W. Myers, *"An O(ND) Difference Algorithm and Its Variations"* (1986). Its
 bisection step is adapted from [diff-match-patch](https://github.com/google/diff-match-patch) (Apache License 2.0).
