@@ -142,6 +142,7 @@ public/              Static site (no build step, no dependencies)
   favicon.svg        Icon
   privacy/           Privacy policy (styled by the duka.tr site, served at duka.tr/diff/privacy/)
 tests/               Diff engine and JSON normalization tests
+docs/images/         Social preview image for GitHub
 .github/workflows/   Tests and GitHub Pages deployment
 ```
 
